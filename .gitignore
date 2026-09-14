@@ -1,0 +1,47 @@
+# Node modules
+/node_modules
+
+# Compilation output
+/dist
+
+# pnpm deploy output
+/bundle
+
+# Hardhat Build Artifacts
+/artifacts
+
+# Hardhat compilation (v2) support directory
+/cache
+
+# Typechain output
+/types
+
+# Environment files
+.env
+.env.*
+!.env.example
+.sepolia-wallet.json
+
+# Project-local SSH deployment key (private and public key stay local)
+/.ssh/
+
+# This public repository contains the EVM contracts only
+/.agents/
+/AGENTS.md
+/backend/
+/web/
+/deploy/
+/ignition/
+/docs/MARMOT_PRODUCT_GROWTH_DESIGN.md
+
+# Hardhat coverage reports
+/coverage
+
+# Gas snapshot files
+/.gas-snapshot
+
+# Snapshot cheatcodes output
+/snapshots
+
+# Deploy artifacts (keep directory)
+/deployments/*.json
